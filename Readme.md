@@ -1,0 +1,1 @@
+# this is readme file we are the doing the devops workshop
